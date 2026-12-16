@@ -1,0 +1,13 @@
+/-!
+# $Δ^1_3$ reals in transitive models
+
+Source: https://mathoverflow.net/questions/480308
+Credit: @mudradimukesh
+
+This file states Part 2 of the question, the part expressible with the definitions below. Every notion is built
+from Mathlib: first-order ZFC (`ZFC`), transitive models, second-order arithmetic and lightface Δ¹ₙ definability
+in a class (`IsDeltaIn`), the constructible hierarchy `L_α[A]` (`LA`), sharps computed inside a transitive class
+(`sharpIn`, `SharpExistsIn`), Woodin cardinals and Δ¹₂ determinacy (for the other parts), and Turing
+reducibility. Sanity lemmas check the definitions in Lean's universe of sets (`ZFSet` satisfies ZFC; `isNat`
+defines `ω`; the numerals are the finite ordinals; the levels `L_α[A]` are transitive; …).
+-/
